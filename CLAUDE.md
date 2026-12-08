@@ -19,8 +19,8 @@ godot --headless --path . -s res://tests/run_tests.gd   # testes (código de sa�
 python3 i18n/build.py               # regenera i18n/strings.gd a partir de i18n/strings.json
 ```
 
-Neste PC o Godot está em `E:\Portable\scoop\apps\godot\4.7.2\godot.console.exe`; o `python3`
-do Scoop é `E:\Portable\scoop\shims\python3.exe` (o `python3` da Microsoft Store pode vir primeiro no PATH).
+Neste PC o Godot e o `python3` vêm do Scoop (`C:\Users\Miguel\scoop\shims`);
+o executável de consola é `C:\Users\Miguel\scoop\apps\godot\current\godot.console.exe`.
 
 CI: `.github/workflows/builds.yml` corre os testes, confirma que `strings.gd` está em sincronia,
 exporta as 4 plataformas a cada push para `main`, publica a versão Web no GitHub Pages e cria
@@ -61,4 +61,4 @@ Remote `git@github.com:mcampilho/classic-arcade.git` (antes `classic-games`), ra
 GitHub Pages: https://mcampilho.github.io/classic-arcade/
 - Executáveis `ClassicArcade.*`; pacote Android `io.github.mcampilho.classicarcade`.
 - Presets do editor, `build.sh` e CI exportam todos para `builds/` (ignorado pelo git):
-  nunca versionar binários exportados. O histórico ainda tem ~280 MB de binários antigos.
+  nunca versionar binários exportados. Os binários antigos já foram retirados do histórico (2026-11-18).
