@@ -37,14 +37,6 @@ No ecrã inicial, o rodapé mostra o clássico que inspirou o jogo com o foco (o
 
 > **Aviso:** este é um projeto de fãs, sem fins comerciais. Os nomes dos jogos que serviram de inspiração são marcas registadas dos respetivos donos e só são referidos para indicar essa inspiração; este projeto não tem qualquer ligação a essas empresas. Todo o código, gráficos, sons e músicas são originais.
 
-## Abrir o projeto
-
-1. Instala o [Godot 4.7](https://godotengine.org/download) (versão normal, não .NET).
-2. No Project Manager: **Import** → escolhe `project.godot`.
-3. **F5** para jogar.
-
-Em todos os jogos: **Esc / P / Start** pausa; **F11** ecrã inteiro; no Android o botão "voltar" pausa e volta ao menu.
-
 ## Raquetes (1972)
 
 *Inspirado em [Pong](https://pt.wikipedia.org/wiki/Pong) (Atari, 1972).*
@@ -569,6 +561,14 @@ Jogo original inspirado nos puzzles como o Lemmings: as ovelhas saem do curral e
 - Cada nível diz quantas ovelhas tens de salvar e quanto tempo há. Se não chegares lá, repetes o nível.
 - Funções: **Trepadora** (sobe paredes), **Guarda-chuva** (cai devagar, sem se magoar), **Bloqueadora** (faz as outras darem meia-volta), **Construtora** (12 degraus de ponte), **Escavadora** (túnel em frente), **Mineira** (túnel na diagonal) e **Cavadora** (buraco para baixo).
 - Uma queda grande é fatal, a não ser com guarda-chuva. O aço não se escava.
+
+## Abrir o projeto
+
+1. Instala o [Godot 4.7](https://godotengine.org/download) (versão normal, não .NET).
+2. No Project Manager: **Import** → escolhe `project.godot`.
+3. **F5** para jogar.
+
+Em todos os jogos: **Esc / P / Start** pausa; **F11** ecrã inteiro; no Android o botão "voltar" pausa e volta ao menu.
 
 ## Estrutura
 
